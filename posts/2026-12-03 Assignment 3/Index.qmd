@@ -1,0 +1,9 @@
+---
+title: "Assignment 3"
+description: Assignment 3
+author:
+  - name: Meagan Abaya
+    affiliation: Department of Economics, University of Winnipeg
+---
+
+[Download Assignment 3 (PDF)](assignment_3_final.pdf)
