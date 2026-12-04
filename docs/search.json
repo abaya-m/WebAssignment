@@ -18,7 +18,7 @@
     "href": "Blog.html",
     "title": "Blog Page",
     "section": "",
-    "text": "Assignment 1\n\n\nAssignment 1\n\n\n\nMeagan Abaya\n\n\n\n\n\n\n\n\n\n\n\nAssignment 2\n\n\nAssignment 2\n\n\n\nMeagan Abaya\n\n\n\n\n\n\nNo matching items"
+    "text": "Assignment 1\n\n\nAssignment 1\n\n\n\nMeagan Abaya\n\n\n\n\n\n\n\n\n\n\n\nAssignment 2\n\n\nAssignment 2\n\n\n\nMeagan Abaya\n\n\n\n\n\n\n\n\n\n\n\nGECON 7201\nApplied Econometrics\n\n\n\n\n\n\n\n\n:::\n\n:::\n\n\n\n\n\n\nAssignment 3\n\n\nAssignment 3\n\n\n\nMEAGAN ABAYA\n\n\nDec 3, 2026\n\n\n\n\n\n:::\nNo matching items\n:::\n:::"
   },
   {
     "objectID": "posts/2026-10-20 Assignment 1/index.html",
@@ -40,5 +40,33 @@
     "title": "Assignment 2",
     "section": "",
     "text": "Download Assignment 2 (PDF)"
+  },
+  {
+    "objectID": "posts/2026-12-3 Assignment 3/index.html",
+    "href": "posts/2026-12-3 Assignment 3/index.html",
+    "title": "Assignment 3",
+    "section": "",
+    "text": "Download Assignment 3 (PDF)"
+  },
+  {
+    "objectID": "posts/2026-12-03 Quarto/assignment_3.html",
+    "href": "posts/2026-12-03 Quarto/assignment_3.html",
+    "title": "GECON 7201\nApplied Econometrics",
+    "section": "",
+    "text": "123"
+  },
+  {
+    "objectID": "posts/2026-12-03 Quarto/assignment_3.html#due-date",
+    "href": "posts/2026-12-03 Quarto/assignment_3.html#due-date",
+    "title": "GECON 7201\nApplied Econometrics",
+    "section": "Due Date",
+    "text": "Due Date\n[Date] at 11:59 PM"
+  },
+  {
+    "objectID": "posts/2026-12-03 Quarto/assignment_3.html#directions",
+    "href": "posts/2026-12-03 Quarto/assignment_3.html#directions",
+    "title": "GECON 7201\nApplied Econometrics",
+    "section": "Directions",
+    "text": "Directions\nAnswer all questions (100 points total). Upload both a PDF and Quarto file to your website in a new blog post.\nNotation follows the lecture slides: \\(D_i\\) is treatment, \\(Y_{1i}\\) and \\(Y_{0i}\\) are potential outcomes, \\(Y_i\\) is the realized outcome, and \\(\\delta_i = Y_{1i}-Y_{0i}\\) is the individual treatment effect. Answer conceptual questions in complete sentences. For the calculation question, write out the formulas (you may use R as a calculator)."
   }
 ]
