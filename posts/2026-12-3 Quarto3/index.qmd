@@ -1,5 +1,8 @@
 ---
-title: "index"
-format: html
+title: "Assignment 3 Quarto"
+description: "Assignment 3"
+author: "MEAGAN ABAYA"
+date: "2026-12-03"
 ---
 
+[Download Assignment 3 (quarto)](assignment_3.qmd)
